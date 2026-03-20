@@ -1,14 +1,13 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Product Example</title>
-  <meta name="description" content="A product-style landing page structure without Bootstrap classes." />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Example · no Bootstrap</title>
+  <meta name="description" content="Recreation of Bootstrap's product layout using Flexbox & Grid (2x4 tiles + hero).">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <!-- Top navigation -->
   <header>
     <nav aria-label="Primary navigation">
       <a href="#">Tour</a>
@@ -22,114 +21,126 @@
   </header>
 
   <main>
-    <!-- Hero / marketing intro -->
-    <section aria-labelledby="hero-title">
-      <h1 id="hero-title">Punny headline</h1>
-      <p>
-        And an even wittier subheading to boot. Jumpstart your marketing efforts with this
-        example based on Apple’s marketing pages.
-      </p>
-      <p><a href="#">Coming soon</a></p>
+    <section aria-labelledby="hero-title" class="hero">
+      <div class="container">
+        <h1 id="hero-title">Punny headline</h1>
+        <p>
+          And an even wittier subheading to boot. Jumpstart your marketing efforts with this
+          example based on Apple's marketing pages.
+        </p>
+        <p><a href="#" class="button">Coming soon</a></p>
+      </div>
     </section>
 
-    <!-- Product feature tiles (the example repeats these) -->
-    <section aria-label="Product highlights">
-      <article>
-        <h2>Another headline</h2>
-        <p>And an even wittier subheading.</p>
-        <!-- Placeholder for “device”/image block from the original layout -->
-        <div role="img" aria-label="Product image placeholder"></div>
-      </article>
-
-      <article>
-        <h2>Another headline</h2>
-        <p>And an even wittier subheading.</p>
-        <div role="img" aria-label="Product image placeholder"></div>
-      </article>
-
-      <article>
-        <h2>Another headline</h2>
-        <p>And an even wittier subheading.</p>
-        <div role="img" aria-label="Product image placeholder"></div>
-      </article>
-
-      <article>
-        <h2>Another headline</h2>
-        <p>And an even wittier subheading.</p>
-        <div role="img" aria-label="Product image placeholder"></div>
-      </article>
-
-      <article>
-        <h2>Another headline</h2>
-        <p>And an even wittier subheading.</p>
-        <div role="img" aria-label="Product image placeholder"></div>
-      </article>
-
-      <article>
-        <h2>Another headline</h2>
-        <p>And an even wittier subheading.</p>
-        <div role="img" aria-label="Product image placeholder"></div>
-      </article>
-
-      <article>
-        <h2>Another headline</h2>
-        <p>And an even wittier subheading.</p>
-        <div role="img" aria-label="Product image placeholder"></div>
-      </article>
-
-      <article>
-        <h2>Another headline</h2>
-        <p>And an even wittier subheading.</p>
-        <div role="img" aria-label="Product image placeholder"></div>
-      </article>
+    <section aria-label="Product highlights" class="product-grid">
+      <div class="grid-container">
+        <!-- Box 1: dark grey background, white inner box -->
+        <article class="dark-card">
+          <h2>Another headline</h2>
+          <p>And an even wittier subheading.</p>
+          <div class="img-placeholder inner-box white-box" role="img" aria-label="Product image placeholder"></div>
+        </article>
+        
+        <!-- Box 2: white background, dark grey inner box -->
+        <article>
+          <h2>Another headline</h2>
+          <p>And an even wittier subheading.</p>
+          <div class="img-placeholder inner-box darkgrey-box" role="img" aria-label="Product image placeholder"></div>
+        </article>
+        
+        <!-- Box 3: white background, dark grey inner box -->
+        <article>
+          <h2>Another headline</h2>
+          <p>And an even wittier subheading.</p>
+          <div class="img-placeholder inner-box darkgrey-box" role="img" aria-label="Product image placeholder"></div>
+        </article>
+        
+        <!-- Box 4: blue background, white inner box -->
+        <article class="blue-card">
+          <h2>Another headline</h2>
+          <p>And an even wittier subheading.</p>
+          <div class="img-placeholder inner-box white-box" role="img" aria-label="Product image placeholder"></div>
+        </article>
+        
+        <!-- Box 5: white background, grey inner box -->
+        <article>
+          <h2>Another headline</h2>
+          <p>And an even wittier subheading.</p>
+          <div class="img-placeholder inner-box grey-box" role="img" aria-label="Product image placeholder"></div>
+        </article>
+        
+        <!-- Box 6: white background, grey inner box -->
+        <article>
+          <h2>Another headline</h2>
+          <p>And an even wittier subheading.</p>
+          <div class="img-placeholder inner-box grey-box" role="img" aria-label="Product image placeholder"></div>
+        </article>
+        
+        <!-- Box 7: white background, grey inner box -->
+        <article>
+          <h2>Another headline</h2>
+          <p>And an even wittier subheading.</p>
+          <div class="img-placeholder inner-box grey-box" role="img" aria-label="Product image placeholder"></div>
+        </article>
+        
+        <!-- Box 8: white background, grey inner box -->
+        <article>
+          <h2>Another headline</h2>
+          <p>And an even wittier subheading.</p>
+          <div class="img-placeholder inner-box grey-box" role="img" aria-label="Product image placeholder"></div>
+        </article>
+      </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer>
-    <p>© 2017–2018</p>
+    <div class="footer-container">
+      <div class="copyright">
+        <p>© 2017–2018</p>
+      </div>
 
-    <section aria-labelledby="footer-features">
-      <h2 id="footer-features">Features</h2>
-      <ul>
-        <li><a href="#">Cool stuff</a></li>
-        <li><a href="#">Random feature</a></li>
-        <li><a href="#">Team feature</a></li>
-        <li><a href="#">Stuff for developers</a></li>
-        <li><a href="#">Another one</a></li>
-        <li><a href="#">Last time</a></li>
-      </ul>
-    </section>
+      <section aria-labelledby="footer-features">
+        <h2 id="footer-features">Features</h2>
+        <ul>
+          <li><a href="#">Cool stuff</a></li>
+          <li><a href="#">Random feature</a></li>
+          <li><a href="#">Team feature</a></li>
+          <li><a href="#">Stuff for developers</a></li>
+          <li><a href="#">Another one</a></li>
+          <li><a href="#">Last time</a></li>
+        </ul>
+      </section>
 
-    <section aria-labelledby="footer-resources-1">
-      <h2 id="footer-resources-1">Resources</h2>
-      <ul>
-        <li><a href="#">Resource</a></li>
-        <li><a href="#">Resource name</a></li>
-        <li><a href="#">Another resource</a></li>
-        <li><a href="#">Final resource</a></li>
-      </ul>
-    </section>
+      <section aria-labelledby="footer-resources-1">
+        <h2 id="footer-resources-1">Resources</h2>
+        <ul>
+          <li><a href="#">Resource</a></li>
+          <li><a href="#">Resource name</a></li>
+          <li><a href="#">Another resource</a></li>
+          <li><a href="#">Final resource</a></li>
+        </ul>
+      </section>
 
-    <section aria-labelledby="footer-resources-2">
-      <h2 id="footer-resources-2">Resources</h2>
-      <ul>
-        <li><a href="#">Business</a></li>
-        <li><a href="#">Education</a></li>
-        <li><a href="#">Government</a></li>
-        <li><a href="#">Gaming</a></li>
-      </ul>
-    </section>
+      <section aria-labelledby="footer-resources-2">
+        <h2 id="footer-resources-2">Resources</h2>
+        <ul>
+          <li><a href="#">Business</a></li>
+          <li><a href="#">Education</a></li>
+          <li><a href="#">Government</a></li>
+          <li><a href="#">Gaming</a></li>
+        </ul>
+      </section>
 
-    <section aria-labelledby="footer-about">
-      <h2 id="footer-about">About</h2>
-      <ul>
-        <li><a href="#">Team</a></li>
-        <li><a href="#">Locations</a></li>
-        <li><a href="#">Privacy</a></li>
-        <li><a href="#">Terms</a></li>
-      </ul>
-    </section>
+      <section aria-labelledby="footer-about">
+        <h2 id="footer-about">About</h2>
+        <ul>
+          <li><a href="#">Team</a></li>
+          <li><a href="#">Locations</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </section>
+    </div>
   </footer>
 </body>
 </html>
